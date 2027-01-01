@@ -27,4 +27,4 @@ A keyboard is enough. Controllers and steering wheels work too.
 
 ## What it keeps
 
-Your settings, your songs and your invite code stay on your PC. The launcher only talks to this page, to look for updates. To remove everything, use Installed apps in Windows.
+Your username, your settings, your songs and your invite code stay on your PC. The launcher only talks to this page, to look for updates. To remove everything, use Installed apps in Windows.
